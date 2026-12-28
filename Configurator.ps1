@@ -9,7 +9,7 @@ $settingsFile=Join-Path $base 'last-path.txt'
 $script:root=$null;$script:store=$null;$script:stateStore=$null;$script:state=$null;$script:plan=@();$script:fingerprint=$null;$script:hardware=$null
 $dark=[Drawing.Color]::FromArgb(22,27,35);$panel=[Drawing.Color]::FromArgb(32,39,49);$white=[Drawing.Color]::FromArgb(236,240,245);$muted=[Drawing.Color]::FromArgb(166,181,196);$gold=[Drawing.Color]::FromArgb(213,172,83)
 $form=New-Object Windows.Forms.Form
-$form.Text='BlackReach | Star Citizen Graphics Configurator 0.2.0'
+$form.Text='BlackReach | Star Citizen Graphics Configurator 0.2.1'
 $form.Size=New-Object Drawing.Size(1240,900);$form.MinimumSize=New-Object Drawing.Size(1220,770)
 $form.StartPosition='CenterScreen';$form.BackColor=$dark;$form.ForeColor=$white;$form.Font=New-Object Drawing.Font('Segoe UI',10)
 function Label($text,$x,$y,$w,$h=24){$c=New-Object Windows.Forms.Label;$c.Text=$text;$c.Location=New-Object Drawing.Point($x,$y);$c.Size=New-Object Drawing.Size($w,$h);$c.ForeColor=$white;return $c}

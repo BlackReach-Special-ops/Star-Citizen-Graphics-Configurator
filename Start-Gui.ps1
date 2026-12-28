@@ -3,7 +3,7 @@ $logDir=Join-Path $env:LOCALAPPDATA 'BlackReach\GraphicsConfigurator\Logs'
 $log=Join-Path $logDir 'launch.log'
 try{
  [void][IO.Directory]::CreateDirectory($logDir)
- [IO.File]::AppendAllText($log,([DateTime]::Now.ToString('s')+' Launching 0.2.0 from '+$PSScriptRoot+[Environment]::NewLine))
+ [IO.File]::AppendAllText($log,([DateTime]::Now.ToString('s')+' Launching 0.2.1 from '+$PSScriptRoot+[Environment]::NewLine))
  foreach($name in @('Core.ps1','Configurator.ps1')){
   $tokens=$null;$errors=$null
   $file=Join-Path $PSScriptRoot $name
